@@ -2,18 +2,18 @@
 
 A simple demo project.
 
-## Instalation
+## Installation
 
 Run the following to get started:
 
 ```
-npm instal
+npm install
 ```
 
 ## Usage
 
-This project provids a few helper utilties for working with strings.
+This project provides a few helper utilities for working with strings.
 
 ## Contributing
 
-Contributions wellcome! Please open an issue or PR.
+Contributions welcome! Please open an issue or PR.
